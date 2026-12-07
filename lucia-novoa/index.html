@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucía Novoa · Yoga & movimiento en Nueva Córdoba</title>
+<meta name="description" content="Clases de yoga y movimiento con Lucía Novoa en Nueva Córdoba. Te acompaño a volver a habitarte. Reservá tu clase por Instagram.">
+<link rel="canonical" href="https://mgserviciosejecutivos.com/paginas/lucia-novoa/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Lucía Novoa · Yoga & movimiento">
+<meta property="og:description" content="Clases de yoga y movimiento en Nueva Córdoba. Reservá tu clase y te respondo por Instagram.">
+<meta property="og:url" content="https://mgserviciosejecutivos.com/paginas/lucia-novoa/">
+<meta property="og:image" content="https://mgserviciosejecutivos.com/paginas/lucia-novoa/og.jpg">
+<meta property="og:image:secure_url" content="https://mgserviciosejecutivos.com/paginas/lucia-novoa/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lucía Novoa, yoga y movimiento en Nueva Córdoba">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4EEE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F4EEE6; --sand:#E9DFD1; --clay:#B4694A; --clay-d:#93533A;
+  --olive:#3D4636; --ink:#2B2A26; --muted:#6E685E; --line:#D9CDBC;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --pad:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--clay);font-weight:600}
+h1,h2,h3{text-wrap:balance;font-family:var(--serif);font-weight:500;line-height:1.08;color:var(--olive)}
+h2{font-size:clamp(36px,5.2vw,58px)}
+h2 em,h1 em{font-style:italic;color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s;cursor:pointer;border:0;font-family:var(--sans)}
+.btn-clay{background:var(--clay);color:#fff}
+.btn-clay:hover{background:var(--clay-d)}
+.btn-line{border:1.5px solid var(--olive);color:var(--olive);background:transparent}
+.btn-line:hover{background:var(--olive);color:var(--cream)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+nav.solid{background:rgba(244,238,230,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-size:26px;color:var(--olive);line-height:1}
+.logo small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.links{display:flex;gap:34px;align-items:center;font-size:14px;font-weight:500}
+.links a:not(.btn):hover{color:var(--clay)}
+.links .btn{padding:11px 22px;font-size:14px}
+@media(max-width:860px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{padding:120px 0 80px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(46px,7vw,92px);margin:22px 0 24px}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:470px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.tag{font-size:13px;padding:7px 15px;border:1px solid var(--line);border-radius:999px;color:var(--olive);background:rgba(255,255,255,.35)}
+.arch{position:relative;justify-self:center;width:100%;max-width:470px}
+.arch-img{aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(61,70,54,.45)}
+.arch-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.badge{position:absolute;left:-22px;bottom:46px;background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 14px 30px -18px rgba(0,0,0,.3)}
+.badge b{font-family:var(--serif);font-size:30px;color:var(--clay);font-weight:600;line-height:1}
+.badge span{font-size:12.5px;color:var(--muted);line-height:1.3}
+.sun{position:absolute;right:-18px;top:30px;width:84px;height:84px;border-radius:50%;background:var(--clay);opacity:.9;display:grid;place-items:center;color:#fff;font-family:var(--serif);font-style:italic;font-size:15px;text-align:center;line-height:1.1}
+@media(max-width:860px){
+  .hero{padding:100px 0 60px}
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero p.lead{margin:0 auto}
+  .hero .ctas,.tags{justify-content:center}
+  .arch{max-width:360px;margin-top:10px}
+  .badge{left:50%;transform:translateX(-50%);bottom:-26px;white-space:nowrap}
+  .sun{right:-6px;top:10px;width:72px;height:72px;font-size:13px}
+}
+
+/* quote */
+.quote{background:var(--olive);color:var(--cream);padding:clamp(70px,10vw,120px) 0;text-align:center}
+.quote blockquote{font-family:var(--serif);font-size:clamp(28px,4.2vw,48px);line-height:1.25;font-style:italic;max-width:900px;margin:0 auto}
+.quote blockquote em{color:#E3B79F}
+.quote .sig{margin-top:28px;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#C9C3B4}
+
+/* section base */
+section.pad{padding:clamp(80px,10vw,130px) 0}
+.head{text-align:center;max-width:640px;margin:0 auto clamp(44px,6vw,70px)}
+.head h2{margin:14px 0 16px}
+.head p{color:var(--muted)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.about-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.about-photos img:last-child{margin-top:48px}
+.about h2{margin:14px 0 22px}
+.about p{color:var(--muted);margin-bottom:16px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.pillar{border-top:1.5px solid var(--clay);padding-top:14px}
+.pillar b{font-family:var(--serif);font-size:24px;color:var(--olive);font-weight:500;display:block}
+.pillar span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.about-text{text-align:center}.pillars{text-align:left}}
+@media(max-width:480px){.pillars{grid-template-columns:1fr}.pillar{text-align:center}}
+
+/* clases */
+.clases{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--cream);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3.4;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .tx{padding:26px 26px 30px;display:flex;flex-direction:column;flex:1}
+.card .num{font-size:12px;letter-spacing:.24em;color:var(--clay);font-weight:600}
+.card h3{font-size:31px;margin:8px 0 10px}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.card a{margin-top:20px;font-weight:600;font-size:14px;color:var(--clay);display:inline-flex;gap:8px;align-items:center}
+@media(max-width:900px){.cards{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal figure{border-radius:20px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.gal figure:hover img{transform:scale(1.05)}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+/* proceso */
+.proc{background:var(--olive);color:var(--cream)}
+.proc h2{color:var(--cream)}
+.proc .head p{color:#C9C3B4}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border:1px solid rgba(244,238,230,.18);border-radius:22px;padding:30px 24px;text-align:center}
+.step .n{width:52px;height:52px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:var(--clay);font-family:var(--serif);font-size:24px;color:#fff}
+.step h3{color:var(--cream);font-size:25px;margin-bottom:8px}
+.step p{font-size:14.5px;color:#C9C3B4}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* comunidad */
+.com{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.com-img{border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-width:460px;width:100%;justify-self:center}
+.com-img img{width:100%;height:100%;object-fit:cover}
+.com h2{margin:14px 0 20px}
+.com p{color:var(--muted);margin-bottom:16px}
+.checks{list-style:none;margin:24px 0 32px}
+.checks li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--line)}
+.checks li:before{content:"";position:absolute;left:4px;top:17px;width:14px;height:14px;border-radius:50%;border:2px solid var(--clay)}
+@media(max-width:860px){.com{grid-template-columns:1fr}.com-text{text-align:center}.checks{text-align:left;max-width:420px;margin-left:auto;margin-right:auto}}
+
+/* reserva */
+.reserva{background:var(--sand)}
+.res-box{display:grid;grid-template-columns:.85fr 1.15fr;background:var(--cream);border-radius:32px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(61,70,54,.5)}
+.res-side{position:relative;min-height:100%}
+.res-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.res-side .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,42,38,0) 35%,rgba(43,42,38,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:34px;color:#fff}
+.res-side h3{font-family:var(--serif);color:#fff;font-size:34px;font-weight:500;line-height:1.1}
+.res-side p{font-size:14px;opacity:.85;margin-top:8px}
+form{padding:clamp(28px,4vw,52px)}
+form h2{font-size:clamp(32px,4vw,44px);margin:10px 0 8px}
+form .sub{color:var(--muted);font-size:15px;margin-bottom:26px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+label{display:block;font-size:13px;font-weight:600;color:var(--olive);margin-bottom:7px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;outline:none;transition:border .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--clay)}
+textarea{resize:vertical;min-height:92px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{display:none}
+.chips label{margin:0;font-weight:500;font-size:14px;padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;background:#fff;color:var(--ink);transition:.2s}
+.chips input:checked+label{background:var(--olive);border-color:var(--olive);color:var(--cream)}
+form .btn{width:100%;margin-top:8px;padding:17px}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
+@media(max-width:900px){.res-box{grid-template-columns:1fr}.res-side{min-height:320px}}
+@media(max-width:520px){.row{grid-template-columns:1fr;gap:0}}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(43,42,38,.55);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.mbox{background:var(--cream);border-radius:26px;max-width:440px;width:100%;padding:34px 28px;text-align:center}
+.mbox .ic{width:58px;height:58px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)}
+.mbox .ic svg{width:28px;height:28px}
+.mbox h3{font-size:30px;margin-bottom:8px}
+.mbox p{color:var(--muted);font-size:14.5px}
+.mbox pre{white-space:pre-wrap;text-align:left;font-family:var(--sans);font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin:18px 0;max-height:190px;overflow:auto}
+.mbox .btn{width:100%;margin-top:10px}
+.mbox .close{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;margin-top:14px;cursor:pointer}
+
+/* footer */
+footer{background:var(--ink);color:#CFC8BA;padding:70px 0 34px;text-align:center}
+footer .logo{color:var(--cream);font-size:34px}
+footer .logo small{color:#9A9384}
+footer .fl{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:30px 0}
+footer .fl a{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border:1px solid #4A4842;border-radius:999px;font-size:14px;transition:.2s}
+footer .fl a:hover{border-color:var(--clay);color:#fff}
+footer .fl svg{width:17px;height:17px}
+footer .copy{font-size:12.5px;color:#8B8577;border-top:1px solid #3B3A35;padding-top:24px;margin-top:10px}
+
+/* flotante */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF);box-shadow:0 12px 26px -8px rgba(221,42,123,.6);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:28px;height:28px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="logo">Lucía Novoa<small>Yoga & movimiento</small></a>
+    <div class="links">
+      <a href="#enfoque">Mi enfoque</a>
+      <a href="#clases">Clases</a>
+      <a href="#practica">Práctica</a>
+      <a href="#reservar" class="btn btn-clay">Reservar clase</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="eyebrow">Yoga · Movimiento · Conexión</span>
+      <h1>Volver a <em>habitarte</em>, una respiración a la vez</h1>
+      <p class="lead">Clases de yoga y movimiento en Nueva Córdoba para reencontrarte con tu cuerpo, tu respiración y tu calma, a tu ritmo.</p>
+      <div class="ctas">
+        <a href="#reservar" class="btn btn-clay">Reservar mi clase</a>
+        <a href="#clases" class="btn btn-line">Conocer las clases</a>
+      </div>
+      <div class="tags">
+        <span class="tag">Nueva Córdoba</span>
+        <span class="tag">Todos los niveles</span>
+        <span class="tag">Grupos reducidos</span>
+      </div>
+    </div>
+    <div class="arch rv">
+      <div class="arch-img"><img src="hero.jpg" alt="Lucía Novoa practicando movimiento en la playa"></div>
+      <div class="sun">Namasté</div>
+      <div class="badge"><b>+1.8k</b><span>personas en<br>la comunidad</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="quote">
+  <div class="wrap">
+    <blockquote class="rv">"Donde cuerpo, mente y alma se unen en una <em>danza de equilibrio</em> y bienestar."</blockquote>
+    <div class="sig">Lucía Novoa</div>
+  </div>
+</div>
+
+<section class="pad about" id="enfoque">
+  <div class="wrap about-grid">
+    <div class="about-photos rv">
+      <img src="practica-casa.jpg" alt="Lucía en una postura invertida">
+      <img src="movimiento.jpg" alt="Lucía practicando junto a la ventana">
+    </div>
+    <div class="about-text rv">
+      <span class="eyebrow">Mi enfoque</span>
+      <h2>El yoga como camino <em>hacia adentro</em></h2>
+      <p>Cada respiración te acerca a tu esencia, y cada movimiento fortalece no solo el cuerpo, también tu paz interior.</p>
+      <p>En mis clases descubrimos juntas una flexibilidad y una fuerza que no son solo físicas, sino también mentales y emocionales. Una práctica para encontrar armonía en medio de la rutina diaria.</p>
+      <div class="pillars">
+        <div class="pillar"><b>Yoga</b><span>Posturas, alineación y respiración consciente</span></div>
+        <div class="pillar"><b>Movimiento</b><span>Fluir sin resistencia y disfrutar del cuerpo</span></div>
+        <div class="pillar"><b>Conexión</b><span>Volver al presente y a vos misma</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad clases" id="clases">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Clases</span>
+      <h2>Encontrá tu <em>forma</em> de practicar</h2>
+      <p>No hace falta experiencia previa. Cada clase se adapta a tu momento y a tu cuerpo.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv">
+        <div class="ph"><img src="clase-grupal.jpg" alt="Clase de yoga grupal"></div>
+        <div class="tx"><span class="num">01</span><h3>Yoga grupal</h3><p>Clases en grupos reducidos en Nueva Córdoba, con acompañamiento cercano y una energía compartida que inspira.</p><a href="#reservar" data-tipo="Yoga grupal">Reservar →</a></div>
+      </article>
+      <article class="card rv">
+        <div class="ph"><img src="estudio.jpg" alt="Práctica de movimiento en el estudio"></div>
+        <div class="tx"><span class="num">02</span><h3>Movimiento</h3><p>Una práctica fluida donde el movimiento guía sin resistencia. Para liberar tensiones y sentirte libre.</p><a href="#reservar" data-tipo="Movimiento">Reservar →</a></div>
+      </article>
+      <article class="card rv">
+        <div class="ph"><img src="practica-ventana.jpg" alt="Clase personalizada de yoga"></div>
+        <div class="tx"><span class="num">03</span><h3>Clase personalizada</h3><p>Un espacio uno a uno para trabajar tus objetivos, tu ritmo y lo que tu cuerpo necesita hoy.</p><a href="#reservar" data-tipo="Clase personalizada">Reservar →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="practica">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Mi práctica</span>
+      <h2>En cualquier momento, <em>en cualquier lugar</em></h2>
+      <p>El cuerpo pide moverse. Algunos momentos de mi práctica, del mar a la montaña.</p>
+    </div>
+    <div class="gal">
+      <figure class="rv"><img src="atardecer.jpg" alt="Postura de yoga al atardecer en la playa"></figure>
+      <figure class="rv"><img src="equilibrio.jpg" alt="Equilibrio sobre una roca frente al lago"></figure>
+      <figure class="rv"><img src="montana.jpg" alt="Práctica en la montaña"></figure>
+      <figure class="rv"><img src="alegria.jpg" alt="Lucía sonriendo con los brazos en alto"></figure>
+      <figure class="rv"><img src="sendero.jpg" alt="Caminata en un sendero verde"></figure>
+      <figure class="rv"><img src="lago.jpg" alt="Lago entre montañas y bosque"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="pad proc">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow" style="color:#E3B79F">Cómo empezar</span>
+      <h2>Tu primera clase en <em style="color:#E3B79F">4 pasos</em></h2>
+      <p>Simple y sin vueltas. Te respondo personalmente por Instagram.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">1</div><h3>Elegí</h3><p>La clase y el día que mejor te quedan.</p></div>
+      <div class="step rv"><div class="n">2</div><h3>Escribime</h3><p>Completá el formulario y se arma tu mensaje.</p></div>
+      <div class="step rv"><div class="n">3</div><h3>Coordinamos</h3><p>Te confirmo horario y lugar por Instagram.</p></div>
+      <div class="step rv"><div class="n">4</div><h3>Respirá</h3><p>Traé ropa cómoda. Del resto me ocupo yo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap com">
+    <div class="com-img rv"><img src="clase-sala.jpg" alt="Alumnas practicando en la sala"></div>
+    <div class="com-text rv">
+      <span class="eyebrow">Comunidad</span>
+      <h2>Un espacio para <em>compartir</em></h2>
+      <p>Las clases son mucho más que posturas. Es un lugar para encontrarte con otras personas que también eligen cuidarse y bajar el ritmo.</p>
+      <ul class="checks">
+        <li>Grupos reducidos y atención personalizada</li>
+        <li>Clases para todos los niveles</li>
+        <li>Un ambiente cálido, sin exigencias ni comparaciones</li>
+      </ul>
+      <a href="#reservar" class="btn btn-clay">Quiero sumarme</a>
+    </div>
+  </div>
+</section>
+
+<section class="pad reserva" id="reservar">
+  <div class="wrap">
+    <div class="res-box rv">
+      <div class="res-side">
+        <img src="lago.jpg" alt="Lago entre montañas y bosque en Córdoba">
+        <div class="ov"><h3>Tu práctica empieza acá</h3><p>Completá tus datos y tu mensaje queda listo para enviármelo por Instagram.</p></div>
+      </div>
+      <form id="f" novalidate>
+        <span class="eyebrow">Reservar clase</span>
+        <h2>Reservá tu <em>lugar</em></h2>
+        <p class="sub">Te respondo por mensaje directo para coordinar día y horario.</p>
+        <div class="row">
+          <div class="field"><label for="nombre">Tu nombre</label><input id="nombre" required placeholder="Ej. Sofía"></div>
+          <div class="field"><label for="tipo">Clase</label>
+            <select id="tipo"><option>Yoga grupal</option><option>Movimiento</option><option>Clase personalizada</option><option>Todavía no sé</option></select></div>
+        </div>
+        <div class="field"><label>Días que te quedan mejor</label>
+          <div class="chips" id="dias">
+            <input type="checkbox" id="d1" value="Lunes"><label for="d1">Lun</label>
+            <input type="checkbox" id="d2" value="Martes"><label for="d2">Mar</label>
+            <input type="checkbox" id="d3" value="Miércoles"><label for="d3">Mié</label>
+            <input type="checkbox" id="d4" value="Jueves"><label for="d4">Jue</label>
+            <input type="checkbox" id="d5" value="Viernes"><label for="d5">Vie</label>
+            <input type="checkbox" id="d6" value="Sábado"><label for="d6">Sáb</label>
+          </div></div>
+        <div class="row">
+          <div class="field"><label for="turno">Momento del día</label>
+            <select id="turno"><option>Mañana</option><option>Tarde</option><option>Noche</option></select></div>
+          <div class="field"><label for="nivel">Experiencia</label>
+            <select id="nivel"><option>Nunca practiqué</option><option>Practiqué alguna vez</option><option>Practico seguido</option></select></div>
+        </div>
+        <div class="field"><label for="msg">¿Algo que quieras contarme? (opcional)</label><textarea id="msg" placeholder="Lesiones, objetivos, lo que necesites"></textarea></div>
+        <button class="btn btn-clay" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>Enviar por Instagram</button>
+        <p class="note">Se copia tu mensaje y se abre el chat de @lucianovoa__</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Lucía Novoa<small>Yoga & movimiento</small></div>
+    <div class="fl">
+      <a href="https://www.instagram.com/lucianovoa__/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@lucianovoa__</a>
+      <a href="https://ig.me/m/lucianovoa__" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Mensaje directo</a>
+      <a href="https://maps.google.com/?q=Nueva+Córdoba,+Córdoba,+Argentina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Nueva Córdoba</a>
+    </div>
+    <div class="copy">© 2026 Lucía Novoa · Yoga & movimiento · Córdoba, Argentina</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://ig.me/m/lucianovoa__" target="_blank" rel="noopener" aria-label="Escribir por Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></a>
+
+<div class="modal" id="modal">
+  <div class="mbox">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></div>
+    <h3>¡Mensaje copiado!</h3>
+    <p>Se abrió el chat de Instagram de Lucía. Mantené apretado el cuadro de texto y tocá <b>Pegar</b> para enviarlo.</p>
+    <pre id="mtext"></pre>
+    <a class="btn btn-clay" id="mopen" href="https://ig.me/m/lucianovoa__" target="_blank" rel="noopener">Abrir chat de Instagram</a>
+    <button class="btn btn-line" id="mcopy" type="button">Copiar mensaje otra vez</button>
+    <button class="close" id="mclose" type="button">Cerrar</button>
+  </div>
+</div>
+
+<script>
+const IG='https://ig.me/m/lucianovoa__';
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-tipo]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('tipo').value=a.dataset.tipo}));
+
+function armar(){
+  const n=document.getElementById('nombre').value.trim();
+  const dias=[...document.querySelectorAll('#dias input:checked')].map(i=>i.value);
+  const m=document.getElementById('msg').value.trim();
+  let t='Hola Lucía! Soy '+n+'. Quiero reservar una clase.\n\n';
+  t+='Clase: '+document.getElementById('tipo').value+'\n';
+  t+='Días: '+(dias.length?dias.join(', '):'A coordinar')+'\n';
+  t+='Momento: '+document.getElementById('turno').value+'\n';
+  t+='Experiencia: '+document.getElementById('nivel').value;
+  if(m) t+='\n\n'+m;
+  t+='\n\n(Mensaje enviado desde tu web)';
+  return t;
+}
+function copiar(t){
+  if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t).catch(()=>fallback(t))}
+  fallback(t);return Promise.resolve();
+}
+function fallback(t){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+const modal=document.getElementById('modal');
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const nombre=document.getElementById('nombre');
+  if(!nombre.value.trim()){nombre.focus();nombre.style.borderColor='#B4694A';return}
+  const t=armar();
+  copiar(t);
+  document.getElementById('mtext').textContent=t;
+  modal.classList.add('on');
+  window.open(IG,'_blank');
+});
+document.getElementById('mcopy').addEventListener('click',()=>{copiar(document.getElementById('mtext').textContent);document.getElementById('mcopy').textContent='Copiado ✓'});
+document.getElementById('mclose').addEventListener('click',()=>modal.classList.remove('on'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('on')});
+</script>
+</body>
+</html>
